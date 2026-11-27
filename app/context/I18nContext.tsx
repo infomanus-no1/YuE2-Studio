@@ -20,8 +20,11 @@ export const I18nProvider: React.FC<{ children: ReactNode }> = ({ children }) =>
   const [language, setLanguage] = useState<Language>(() => {
     const stored = localStorage.getItem('language') as Language;
     if (stored && stored in LANGUAGE_NAMES) return stored;
-    if (typeof navigator !== 'undefined' && navigator.language?.startsWith('ru')) return 'ru';
-    if (typeof navigator !== 'undefined' && navigator.language?.startsWith('pt')) return 'pt';
+
+    const browserLang = typeof navigator !== 'undefined' ? navigator.language?.toLowerCase() : '';
+    if (browserLang.startsWith('ru')) return 'ru';
+    if (browserLang.startsWith('pt')) return 'pt';
+    if (browserLang.startsWith('hu')) return 'hu';
     return 'en';
   });
 

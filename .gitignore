@@ -32,3 +32,6 @@ desktop/src-tauri/tauri.release.conf.json
 /_archive-*
 app/yue2_studio_suite_builder.py
 app/yue2_builder_config.json
+00_dir_fajl_listazo.py
+yue2_studio_suite_builder.py
+yue2_builder_config.json

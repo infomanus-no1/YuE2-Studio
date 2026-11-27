@@ -110,4 +110,22 @@ const pt: Strings = {
   stemMixNote: 'O que se define aqui é para ouvir: os ficheiros das pistas são guardados exatamente como foram separados.',
 };
 
-export const stemMixerStrings = { en, ru, zh, ja, ko, pt };
+const hu: Strings = {
+  stemMixPlay: 'Stemek együttes lejátszása',
+  stemMixPause: 'Stemek szüneteltetése',
+  stemMixLoop: 'Ismétlés',
+  stemMixFrom: 'ettől',
+  stemMixTo: 'eddig',
+  stemMixLoopStart: 'Ismétlés kezdete, másodperc',
+  stemMixLoopEnd: 'Ismétlés vége, másodperc',
+  stemMixStartHere: 'Kezdés itt',
+  stemMixEndHere: 'Vége itt',
+  stemMixMute: 'Némítás',
+  stemMixSolo: 'Szóló',
+  stemMixVolume: 'Hangerő',
+  stemMixPan: 'Panoráma',
+  stemMixSave: 'Stem mentése',
+  stemMixNote: 'Az itt megadott beállítások csak a visszahallgatásra vonatkoznak: a stemfájlokat a program pontosan a szétválasztott állapotukban menti el.',
+};
+
+export const stemMixerStrings = { en, ru, zh, ja, ko, pt, hu };

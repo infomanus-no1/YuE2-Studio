@@ -40,6 +40,7 @@ const labels = {
     caption: 'Descrição da cena', music: 'Música', speech_text: 'Texto falado', speech_style: 'Voz e interpretação',
     effects: 'Efeitos sonoros', environment: 'Som ambiente', speechOmitted: 'Deixe o texto em branco para omitir a fala.',
   },
+  hu: { caption: 'Jelenet összefoglalása', music: 'Zene', speech_text: 'Kimondott szöveg', speech_style: 'Hang és előadásmód', effects: 'Hangeffektek', environment: 'Környezeti hang', speechOmitted: 'Hagyd üresen a kimondott szöveget a beszéd kihagyásához.' },
 };
 
 export function MiDashengFields({ value, onChange }: { value: MiDashengPrompt; onChange: (value: MiDashengPrompt) => void }) {

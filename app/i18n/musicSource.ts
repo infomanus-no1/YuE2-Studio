@@ -47,6 +47,14 @@ export const musicSourceStrings = {
     keyMissing: 'Adicione uma chave de API do OpenRouter para gerar música.', openCloudSettings: 'Abrir configurações da nuvem',
     openResources: 'Instalar modelos locais',
   },
+    hu: {
+    updateModel: 'Frissítés', transferStages: { verifying: 'Ellenőrzés…', downloading: 'Letöltés…', activating: 'Aktiválás…' },
+    modelFamily: 'Modell', refreshPackages: 'Telepíthető modellek frissítése', installModel: 'Telepítés', installing: 'Telepítés…', engine: 'Zenei motor', local: 'Helyi YuE2', model: 'OpenRouter zenei modell', choose: 'Válassz modellt',
+    loading: 'OpenRouter modellek betöltése…', empty: 'Nem érhetők el OpenRouter zenei modellek.',
+    catalogError: 'Nem sikerült betölteni az OpenRouter zenei modelleket.', refresh: 'Modellek frissítése',
+    keyMissing: 'Adj meg egy OpenRouter API-kulcsot a zenegeneráláshoz.', openCloudSettings: 'Felhőbeállítások megnyitása',
+    openResources: 'Helyi modellek telepítése',
+  },
 };
 
 export const miDashengDurationStrings = {
@@ -56,6 +64,7 @@ export const miDashengDurationStrings = {
   ja: { limit: '生成時間の上限（秒）', hint: '上限は音声ブロック単位に丸められ、生成は早く終わる場合があります。', requested: '指定した生成時間の上限', effective: '音声の長さ', default: 'モデル既定値' },
   ko: { limit: '생성 시간 한도(초)', hint: '한도는 오디오 블록 단위로 조정되며 생성이 더 일찍 끝날 수 있습니다.', requested: '요청한 시간 한도', effective: '오디오 길이', default: '모델 기본값' },
   pt: { limit: 'Limite de duração (segundos)', hint: 'O modelo arredonda o limite em blocos de áudio e pode terminar antes.', requested: 'Limite de duração solicitado', effective: 'Duração do áudio', default: 'Padrão do modelo' },
+  hu: { limit: 'Időtartam-korlát (másodperc)', hint: 'A modell hangblokkokra kerekíti a korlátot, és korábban is befejezheti a generálást.', requested: 'Kért időtartam-korlát', effective: 'Hang időtartama', default: 'Modell alapértelmezése' },
 };
 
 export const nativeMusicSourceStrings = {
@@ -118,5 +127,15 @@ export const nativeMusicSourceStrings = {
     h3PromptRequired: 'Descreva a música instrumental para o MiniMax-H3.',
     settings: 'Configurações de geração', default: 'Padrão do motor', duration: 'Duração (segundos)', steps: 'Etapas',
     seed: 'Semente', lmSeed: 'Semente do modelo de linguagem', scoreKept: 'A partitura ABC fica no rascunho. Este modelo não a utiliza.',
+  },
+  hu: {
+    model: 'Helyi modell', loading: 'Modell elérhetőségének ellenőrzése…', error: 'Nem sikerült ellenőrizni a modell elérhetőségét.',
+    engineMissing: 'Ez a motor nincs telepítve.', empty: 'Nincsenek elérhető profilok.', unavailable: 'Nem elérhető',
+    chooseLegacyProfile: 'Válassz egy profilt új változat létrehozásához. Ez a dal ezeket a modellfájlokat használta.',
+    styleAndLyricsRequired: 'Adj meg stílust és dalszöveget is a MiniMax Music3-hoz.',
+    experimental: 'Kísérleti', manualWeights: 'Töltsd le manuálisan a hiányzó súlyfájlokat', modelDirectory: 'Helyezd a fájlokat a Studio adatmappáján belül ide', weightFiles: 'Súlyfájlok', modelLicense: 'Modell licence',
+    h3PromptRequired: 'Adj meg egy instrumentális zenei promptot a MiniMax-H3-hoz.',
+    settings: 'Generálási beállítások', default: 'Motor alapértelmezése', duration: 'Időtartam (másodperc)', steps: 'Lépések',
+    seed: 'Seed', lmSeed: 'Nyelvi modell seed', scoreKept: 'A piszkozat megőrzi az ABC-kottádat. Ez a modell nem használja.',
   },
 };

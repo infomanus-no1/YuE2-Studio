@@ -117,4 +117,27 @@ const ko: Strings = {
   hubSettingsHint: '익명 통계와 제작자의 소식',
 };
 
-export const noticeStrings = { en, ru, zh, ja, ko };
+const hu: Strings = {
+  hubNoticesRegion: 'Értesítések',
+  hubClose: 'Bezárás',
+  hubAd: 'Hirdetés',
+  hubPromotionsTitle: 'Studio Hub értesítések',
+  hubPromotionsHide: 'Bannerek és felugró ablakok elrejtése',
+  hubPromotionsHint: 'A hírek és az anonim statisztikák külön szabályozhatók.',
+  hubTelemetryTitle: 'Anonim statisztikák',
+  hubTelemetryCheckbox: 'Anonim használati statisztikák küldése',
+  hubTelemetryWhy: 'Annak ismerete, hogy hányan és mire használják a stúdiót, segít eldönteni, min dolgozzunk legközelebb. Semmi személyes adat: nincs dalszöveg, prompt, hanganyag vagy fájlnév — csak darabszámok, a használt stúdiófunkciók nevei (a tartalmuk nélkül), a használt modellkészletek, a verzió, a programjaink által közösen használt számítógép-azonosító (egyirányú hash, nem maga a rendszerazonosító), a videokártya kategóriája, valamint a hibák oka, amelyből az elérési utak, nevek és idézett szövegek még a küldés előtt törlődnek ezen a gépen.',
+  hubTelemetryWhat: 'Mit küld el',
+  hubTelemetryStats: 'Online statisztikák megtekintése',
+  hubTelemetryEnabled: 'A statisztikák be vannak kapcsolva',
+  hubTelemetryDisabled: 'A statisztikák ki vannak kapcsolva',
+  hubTelemetryByEnv: 'A DO_NOT_TRACK vagy a STUDIO_TELEMETRY környezeti változó kikapcsolta.',
+  hubTelemetryReset: 'Új telepítési azonosító',
+  hubTelemetryNothing: 'Ma még nincs küldésre váró adat.',
+  hubFeedUpdated: 'Hírek frissítve:',
+  hubFeedNever: 'A hírek még nem lettek lekérve: a stúdió a kiadáshoz tartozó híreket jeleníti meg.',
+  hubFeedRefresh: 'Ellenőrzés most',
+  hubSettingsHint: 'Anonim statisztikák és hírek a stúdió készítőjétől',
+};
+
+export const noticeStrings = { en, ru, zh, ja, ko, hu };

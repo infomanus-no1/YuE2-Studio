@@ -142,4 +142,32 @@ const ko: Strings = {
   shellSongsReadyMany: '{count}곡이 완성되었습니다(“{title}” 포함).',
 };
 
-export const shellStrings = { en, ru, zh, ja, ko };
+const hu: Strings = {
+  shellRestartStudio: 'YuE2 Studio újraindítása',
+  shellQuitTitle: 'Kilépés a stúdióból?',
+  shellQuitMessage: 'Éppen készül egy dal. A kilépés leállítja a folyamatot.',
+  shellQuitConfirm: 'Kilépés',
+  shellUpdateTitle: 'Új frissítés érhető el',
+  shellUpdateMessage: 'Elérhető az új verzió ({version}). Telepíti most? A stúdió az új verzióval indul újra.',
+  shellUpdatePortable: 'Elérhető az új verzió ({version}). A hordozható változatot manuálisan kell frissíteni: megnyitja a letöltési oldalt?',
+  shellUpdateInstall: 'Telepítés',
+  shellUpdateOpen: 'Oldal megnyitása',
+  shellUpdateLater: 'Később',
+  shellUpdateInstalling: 'Letöltés és telepítés…',
+  shellUpdateFailed: 'A frissítés telepítése nem sikerült: {error}',
+  shellCloseToTray: 'Futtatás folytatása a rendszertálcán az ablak bezárásakor',
+  shellCloseToTrayHint: 'Az ablak bezárása csak elrejti azt, a dalok generálása tovább fut. A rendszertálca ikonjára kattintva visszahozhatja, kilépni pedig a menüjéből tud.',
+  shellNotificationsSection: 'Értesítések',
+  shellNotificationsSectionHint: 'Értesítés, ha elkészült egy dal',
+  shellNotificationsEnabled: 'Windows-értesítések megjelenítése, amikor a dalok generálása befejeződik',
+  shellNotificationsWhy: 'Asztali Windows-értesítést kap, amikor egy dal vagy újrarenderelés elkészül. Ehhez a stúdiónak futnia kell (akár a rendszertálcára rejtve is). A Windows értesítési beállításai és a Ne zavarjanak mód elrejthetik az értesítéseket. Az alkalmazáson belüli üzeneteket ez nem érinti.',
+  shellNotificationsTest: 'Tesztértesítés küldése',
+  shellNotificationsTestBody: 'A YuE2 Studio értesítései működnek.',
+  shellNotificationsTestRequested: 'Az értesítést elküldtük a Windowsnak. A rendszer értesítési beállításai döntik el, hogy megjelenik-e.',
+  shellNotificationsUnavailable: 'A Windows asztali értesítések nem érhetők el. Ehhez a funkcióhoz a Windows rendszerű YuE2 Studio alkalmazás szükséges.',
+  shellNotificationsPreferenceError: 'Nem sikerült beolvasni vagy menteni az értesítési beállítást.',
+  shellSongReadyOne: '„{title}” meghallgatásra kész.',
+  shellSongsReadyMany: '{count} szám elkészült, köztük: „{title}”.',
+};
+
+export const shellStrings = { en, ru, zh, ja, ko, hu };

@@ -155,4 +155,34 @@ const ko: MidiEditorStrings = {
   midiEdApplyHint: '악보를 폼에 넣습니다. 곡을 만들 때 이 악보대로 노래합니다.',
 };
 
-export const midiEditorStrings = { en, ru, zh, ja, ko };
+const hu: MidiEditorStrings = {
+  midiEdTitle: 'MIDI-szerkesztő',
+  midiEdTitleOf: 'MIDI-szerkesztő — {title}',
+  midiEdIntro: 'Játssz be és rögzíts egy szólamot MIDI-billentyűzetről, rajzolj és szerkessz hangjegyeket a többsávos piano rollon, állítsd be a tempót és a hangszereket, majd mentsd a dalt a könyvtárba, vagy használd egy feldolgozás alapjául. A szerkesztő a signal, egy nyílt forráskódú MIDI-szekvenszer.',
+  midiEdOpen: 'MIDI-szerkesztő megnyitása',
+  midiEdEdit: 'MIDI szerkesztése',
+  midiEdUntitled: 'Új MIDI',
+  midiEdLoading: 'A MIDI-szerkesztő indítása…',
+  midiEdSaveTrack: 'MIDI mentése',
+  midiEdSaveTrackHint: 'A szerkesztett MIDI mentése ehhez a számhoz; a szám hanganyaga változatlan marad.',
+  midiEdSaveNew: 'Mentés a könyvtárba',
+  midiEdSaveNewHint: 'A dal hozzáadása a könyvtárhoz új számként: a hanganyag a szerkesztő hangszíneivel szólal meg, a MIDI-fájllal együtt.',
+  midiEdCover: 'Feldolgozáshoz',
+  midiEdCoverHint: 'A dal megtartása és az űrlap megnyitása vele feldolgozás módban: a partitúra a MIDI-ből töltődik be.',
+  midiEdRendering: 'Hanganyag renderelése…',
+  midiEdSavedTrack: 'MIDI elmentve ide: „{title}”',
+  midiEdSavedNew: 'Hozzáadva a könyvtárhoz: „{title}”',
+  midiEdUnsaved: 'nincs mentve',
+  midiEdClose: 'Bezárás',
+  midiSize_edited: 'Szerkesztve',
+  midiEdCloseTitle: 'Bezárod a MIDI-szerkesztőt?',
+  midiEdCloseMessage: 'A nem mentett módosítások elvesznek.',
+  midiEdCloseOk: 'Bezárás mentés nélkül',
+  midiEdKeepEditing: 'Szerkesztés folytatása',
+  midiEdScoreTitle: 'Partitúraszerkesztő',
+  midiEdScoreTitleOf: 'Partitúraszerkesztő — {title}',
+  midiEdApply: 'Alkalmazás',
+  midiEdApplyHint: 'Beilleszti a partitúrát az űrlapba; létrehozáskor ez alapján énekli el a dalt.',
+};
+
+export const midiEditorStrings = { en, ru, zh, ja, ko, hu };

@@ -5,4 +5,5 @@ export const rvcQuickStrings = {
   ja: { quick: '前回の RVC 音声を適用', after: '生成後に RVC テイクを作成', jobs: 'RVC テイク', queued: '待機中', separating: 'ボーカルを分離中', converting: 'ボーカルを変換中', completed: '新しいテイクを保存しました', cancelled: 'キャンセル済み', failed: 'RVC を完了できませんでした' },
   ko: { quick: '마지막 RVC 음성 적용', after: '생성 후 RVC 테이크 만들기', jobs: 'RVC 테이크', queued: '대기 중', separating: '보컬 분리 중', converting: '보컬 변환 중', completed: '새 테이크 저장됨', cancelled: '취소됨', failed: 'RVC를 완료하지 못했습니다' },
   pt: { quick: 'Aplicar a última voz RVC', after: 'Criar uma versão RVC após gerar', jobs: 'Versões RVC', queued: 'Na fila', separating: 'Separando os vocais', converting: 'Convertendo os vocais', completed: 'Nova versão salva', cancelled: 'Cancelado', failed: 'O RVC não pôde terminar' },
+  hu: { quick: 'Utolsó RVC-hang alkalmazása', after: 'RVC-változat készítése generálás után', jobs: 'RVC-változatok', queued: 'Várólistán', separating: 'Ének szétválasztása', converting: 'Ének átalakítása', completed: 'Új változat mentve', cancelled: 'Megszakítva', failed: 'Az RVC nem tudta befejezni' },
 };

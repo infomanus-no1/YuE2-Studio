@@ -88,6 +88,18 @@ const labels: Record<Language, Record<AssetTitle, string>> = {
     tempo: 'Deteção de tempo com Beat This!',
     separator: 'Separação de 6 pistas HT-Demucs',
   },
+  hu: {
+    trainer: 'Tréner',
+    captioner: 'Zeneleíró',
+    base: 'YuE2 alapmodell tanításhoz (INT8 ConvRot)',
+    vae: 'YuE2 VAE kódolóval',
+    tokenizer: 'Szemantikus tokenizáló',
+    score: 'SheetSage2 kottaleíró',
+    aligner: 'MMS dalszöveg-időzítő',
+    moss: 'MOSS-Music hangkódoló (F16)',
+    tempo: 'Beat This! tempófelismerő',
+    separator: 'HT-Demucs 6 sávos szétválasztó',
+  },
 };
 
 /** Keep the service labels for unknown IDs and the revision on older package responses. */

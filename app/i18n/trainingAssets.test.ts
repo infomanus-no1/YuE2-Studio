@@ -7,10 +7,11 @@ describe('training and provider labels', () => {
     const installed = { id: 'music-train', label: 'Trainer (HOT-Step 75923e70)' };
     expect(trainingAssetLabel('ru', installed)).toBe('Тренер (HOT-Step 75923e70)');
     expect(trainingAssetLabel('ja', installed)).toBe('トレーナー (HOT-Step 75923e70)');
+    expect(trainingAssetLabel('hu', installed)).toBe('Tréner (HOT-Step 75923e70)');
     expect(trainingAssetLabel('pt', { id: 'extension', label: 'Custom trainer' })).toBe('Custom trainer');
   });
 
-  it('provides visibility controls and an asset translation in all six languages', () => {
+  it('provides visibility controls and an asset translation in all languages', () => {
     for (const language of Object.keys(LANGUAGE_NAMES) as Language[]) {
       const { providerKeyShow, providerKeyHide, providerKeyReplace } = translations[language];
       expect(providerKeyShow).toBeTruthy();
